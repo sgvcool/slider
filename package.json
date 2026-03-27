@@ -34,7 +34,7 @@
     "gulp-uglify-es": "^1.0.4",
     "gulp-uglifyjs": "^0.6.2",
     "gulp-webp": "^4.0.1",
-    "gulp.spritesmith": "^6.10.1",
+    "gulp.spritesmith": "^6.13.1",
     "imagemin-advpng": "^5.0.0",
     "imagemin-pngquant": "^6.0.0",
     "imagemin-webp": "^5.1.0",
